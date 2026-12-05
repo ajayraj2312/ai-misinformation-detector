@@ -199,9 +199,6 @@ export default function Home() {
               <p className="text-[11px] text-slate-400">text + image, analysed together</p>
             </div>
           </div>
-          <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-medium text-slate-300">
-            Gemini 3.8 Flash · free tier
-          </span>
         </header>
 
         <section className="mt-10 sm:mt-14">
