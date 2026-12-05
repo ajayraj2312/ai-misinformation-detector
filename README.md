@@ -1,5 +1,7 @@
 # AI Misinformation Detector (Multimodal)
 
+**Live demo:** https://ai-misinformation-detector-nine.vercel.app
+
 A small demo that reads a social media claim **and** its image together, then says whether the
 post looks **Credible** or **Misleading** — with per-axis scores and the evidence it used.
 
@@ -60,8 +62,20 @@ in the browser to 1024px JPEG before upload, and the route rejects anything over
 
 ## Deployment
 
-The repo is connected to Vercel. Set `GEMINI_API_KEY` in **Project → Settings → Environment
-Variables** (all environments), then redeploy. No other configuration is required.
+Deployed on Vercel as project `ai-misinformation-detector`. To finish configuring it:
+
+1. Open **Project → Settings → Environment Variables** and add `GEMINI_API_KEY`
+   (Production + Preview).
+2. Redeploy so the new variable is picked up.
+3. Optional: connect the GitHub repo in **Settings → Git** for auto-deploys on push
+   (needs a GitHub login connection on the Vercel account first).
+
+From the CLI, with the project linked:
+
+```bash
+printf 'YOUR_KEY' | npx vercel env add GEMINI_API_KEY production
+npx vercel deploy --prod
+```
 
 ## Notes
 
